@@ -1,0 +1,110 @@
+.input__section{
+    width: 85%;
+    margin: auto;
+    padding-top: var(--space-600);
+}
+
+.input__section-bill{
+    padding-bottom: var(--space-600);
+}
+
+.input__section-bill-input{
+    background: url('../images/icon-dollar.svg') no-repeat var(--space-300) center;
+}
+
+.input__section-people-input{
+    background: url('../images/icon-person.svg') no-repeat var(--space-300) center;
+}
+
+.input__section-input{
+    background-color: var(--clr-neutral-grey-50);
+    border: none;
+    width: 100%;
+    padding-top: var(--space-100);
+    padding-bottom: var(--space-100);
+    padding-left: var(--space-300);
+    padding-right: var(--space-300);
+    text-align: right;
+    font-family: var(--ff-space-mono);
+    font-weight: var(--fw-space-mono-bold);
+    font-size: var(--fs--500);
+    color: var(--clr-neutral-green-900);
+    border-radius: var(--space-100);
+}
+
+.input__section-input--warning{
+    border: 1px solid red;
+}
+
+.input__section-label{
+    font-size: var(--fs-300);
+    color: var(--clr-neutral-grey-500);
+}
+
+.input__section-tip-label{
+    margin-bottom: var(--space-300);
+}
+
+.input__section-tip-inputs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-300);
+}
+
+.input__section-tip-button{
+    background-color: var(--clr-neutral-green-900);
+    color: var(--clr-neutral-white);
+    border: none;
+    font-size: var(--fs--500);
+    font-family: var(--ff-space-mono);
+    font-weight: var(--fw-space-mono-bold);
+    padding-top: var(--space-100);
+    padding-bottom: var(--space-100);
+    border-radius: var(--space-100);
+}
+
+.input__section-tip-button.active{
+    background-color: var(--clr-primary-green-400);
+}
+
+.input__section-info{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.input__section-people-label--warning{
+    text-align: right;
+    font-size: var(--fs-300);
+    color: red;
+}
+
+.input__section-tip-custominput{
+    background-color: var(--clr-neutral-grey-50);
+    border: none;
+    font-size: var(--fs-550);
+    font-family: var(--ff-space-mono);
+    font-weight: var(--fw-space-mono-bold);
+    width: 100%;
+    text-align: right;
+    padding-left: var(--space-300);
+    padding-right: var(--space-300);
+    border-radius: var(--space-100);
+}
+
+.input__section-people{
+    margin-top: var(--space-600);
+}
+
+@media (min-width:55rem) {
+    .input__section{
+        padding-top: 0;
+    }
+    .input__section-tip-inputs{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+
+@media (min-width:65rem) {
+    
+}
